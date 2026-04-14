@@ -1,0 +1,1161 @@
+dddssssdddaaassddwwddaasssddwddwwasssdwaaaddsssddwassdddswassass
+
+[IOCTL MOVE] seq=0 dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=1 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2 dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=3 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=4 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=5 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=6 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=7 dir=d0
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=8 dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=9 dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=a dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=b dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=c dir=53
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=d dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=e dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=f dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=10 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=11 dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=12 dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=13 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=14 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=15 dir=53
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=16 dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=17 dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=18 dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=19 dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=1a dir=d0
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=1b dir=d0
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=1c dir=52
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=1d dir=d0
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=1e dir=d0
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=1f dir=52
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=20 dir=52
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=21 dir=53
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=22 dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=23 dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=24 dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=25 dir=d0
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=26 dir=52
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=27 dir=53
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=28 dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=29 dir=53
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=2a dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=2b dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2c dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=2d dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=2e dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=2f dir=d0
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=30 dir=d0
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=31 dir=52
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=32 dir=53
+[Final Result] 0000
+[IOCTL MOVE] seq=33 dir=d3
+[Final Result] 0001
+[IOCTL MOVE] seq=34 dir=d3
+[Final Result] 0001
+[IOCTL MOVE] seq=35 dir=d0
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=36 dir=d0
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=37 dir=d0
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=38 dir=d3
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=39 dir=52
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=3a dir=53
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=3b dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=3c dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=3d dir=53
+[Set ObjectHandleFlagInformation] val=100
+[Final Result] 0000
+[IOCTL MOVE] seq=3e dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+[IOCTL MOVE] seq=3f dir=d3
+[Set ObjectHandleFlagInformation] val=0
+[Final Result] 0001
+
+[IOCTL MOVE] seq=0 dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=1 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2 dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=3 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=4 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=5 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=6 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=7 dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=8 dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=9 dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=a dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=b dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=c dir=53
+[Final Result] 0000
+[IOCTL MOVE] seq=d dir=d3
+[Final Result] 0001
+[IOCTL MOVE] seq=e dir=d3
+[Final Result] 0001
+[IOCTL MOVE] seq=f dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=10 dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=11 dir=52
+[Final Result] 0001
+[IOCTL MOVE] seq=12 dir=52
+[Final Result] 0001
+[IOCTL MOVE] seq=13 dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=14 dir=d0
+[Final Result] 0001
+[IOCTL MOVE] seq=15 dir=53
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=16 dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=17 dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=18 dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=19 dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=1a dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=1b dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=1c dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=1d dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=1e dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=1f dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=20 dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=21 dir=53
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=22 dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=23 dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=24 dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=25 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=26 dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=27 dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=28 dir=53
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=29 dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=2a dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2b dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2c dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=2d dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=2e dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=2f dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=30 dir=d0
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=31 dir=52
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=32 dir=53
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=33 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=34 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=35 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=36 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=37 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=38 dir=d3
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=39 dir=52
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=3a dir=53
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=3b dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=3c dir=d3
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[Final Result] 0001
+[IOCTL MOVE] seq=3d dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=3e dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=3f dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+
+[IOCTL MOVE] seq=0 dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=1 dir=d0
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2 dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=3 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=4 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=5 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=6 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=7 dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=8 dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=9 dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=a dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=b dir=53
+[Final Result] 0000
+[IOCTL MOVE] seq=c dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=d dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=e dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=f dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=10 dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=11 dir=52
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=12 dir=52
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=13 dir=d0
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=14 dir=d0
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=15 dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=16 dir=53
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=17 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=18 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=19 dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=1a dir=d0
+[Final Result] 0000
+[IOCTL MOVE] seq=1b dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=1c dir=52
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=1d dir=d0
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=1e dir=d0
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=1f dir=52
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=20 dir=52
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=21 dir=53
+[Set Event] MazeMoveOK
+[Final Result] 0000
+[IOCTL MOVE] seq=22 dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=23 dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=24 dir=d3
+[Set Event] MazeMoveWall
+[Final Result] 0001
+[IOCTL MOVE] seq=25 dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=26 dir=52
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=27 dir=53
+[Final Result] 0000
+[IOCTL MOVE] seq=28 dir=53
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=29 dir=53
+[CALL KeReleaseSemaphore] Semphore: \BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[Final Result] 0000
+[IOCTL MOVE] seq=2a dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=2b dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=2c dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=2d dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=2e dir=d3
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=2f dir=d0
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=30 dir=d0
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=31 dir=52
+[Set LastError] LastError=c0de0000
+[Final Result] 0001
+[IOCTL MOVE] seq=32 dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=33 dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=34 dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=35 dir=d0
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=36 dir=d0
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=37 dir=d0
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=38 dir=d3
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=39 dir=52
+[Set LastError] LastError=c0de0001
+[Final Result] 0000
+[IOCTL MOVE] seq=3a dir=53
+[Set ObjectHandleFlagInformation] val=0100
+[Final Result] 0000
+[IOCTL MOVE] seq=3b dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=3c dir=d3
+[Set ObjectHandleFlagInformation] val=0000
+[Final Result] 0001
+[IOCTL MOVE] seq=3d dir=53
+[Final Result] 0000
+[IOCTL MOVE] seq=3e dir=d3
+[Final Result] 0001
+[IOCTL MOVE] seq=3f dir=d3
+[Final Result] 0001
+
+MazeMoveOK==c0de0001==\BaseNamedObjects\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}==ObjectHandleFlagInformationVal_100==0
+MazeMoveWall==c0de0000==\BaseNamedObjects\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}==ObjectHandleFlagInformationVal_000==1
+
+[probe] bridge mode enabled, source=C:\maze_bridge\maze_leak.txt
+[probe] opened event Global\MazeMoveOK
+[probe] opened event Global\MazeMoveWall
+[probe] opened semaphore Global\{A7F3B2C1-9E4D-4C8A-B5D6-1F2E3A4B5C6D}
+[probe] opened semaphore Global\{B8E2C3D0-0F5A-5D9B-C6E7-2A3F4B5C6D7E}
+[move-bridge] seq=0 dir=0x52 result=1
+[move-bridge] seq=1 dir=0x53 result=1
+[move-bridge] seq=2 dir=0xD3 result=1
+[move-bridge] seq=3 dir=0xD0 result=2
+[move-bridge] seq=4 dir=0x52 result=1
+[move-bridge] seq=5 dir=0x53 result=2
+[move-bridge] seq=6 dir=0xD0 result=2
+[move-bridge] seq=7 dir=0xD3 result=1
+[move-bridge] seq=8 dir=0xD0 result=2
+[move-bridge] seq=9 dir=0x52 result=1
+[move-bridge] seq=10 dir=0x53 result=2
+[move-bridge] seq=11 dir=0xD0 result=2
+[move-bridge] seq=12 dir=0xD3 result=1
+[move-bridge] seq=13 dir=0xD0 result=2
+[move-bridge] seq=14 dir=0x52 result=1
+[move-bridge] seq=15 dir=0x53 result=2
+[move-bridge] seq=16 dir=0xD0 result=2
+[move-bridge] seq=17 dir=0xD3 result=1
+[move-bridge] seq=18 dir=0xD0 result=2
+[move-bridge] seq=19 dir=0x52 result=1
+[move-bridge] seq=20 dir=0x53 result=2
+[move-bridge] seq=21 dir=0xD0 result=2
+[move-bridge] seq=22 dir=0xD3 result=1
+[move-bridge] seq=23 dir=0xD0 result=2
+[move-bridge] seq=24 dir=0x52 result=1
+[move-bridge] seq=25 dir=0x53 result=2
+[move-bridge] seq=26 dir=0xD0 result=2
+[move-bridge] seq=27 dir=0xD3 result=1
+[move-bridge] seq=28 dir=0xD0 result=2
+[move-bridge] seq=29 dir=0x52 result=1
+[move-bridge] seq=30 dir=0x53 result=2
+[move-bridge] seq=31 dir=0xD0 result=2
+[move-bridge] seq=32 dir=0xD3 result=2
+[move-bridge] seq=33 dir=0x52 result=2
+[move-bridge] seq=34 dir=0xD3 result=2
+[move-bridge] seq=35 dir=0x53 result=1
+[move-bridge] seq=36 dir=0xD3 result=2
+[move-bridge] seq=37 dir=0x52 result=2
+[move-bridge] seq=38 dir=0xD3 result=2
+[move-bridge] seq=39 dir=0x53 result=1
+[move-bridge] seq=40 dir=0xD3 result=1
+[move-bridge] seq=41 dir=0xD0 result=2
+[move-bridge] seq=42 dir=0x52 result=1
+[move-bridge] seq=43 dir=0x53 result=2
+[move-bridge] seq=44 dir=0xD0 result=2
+[move-bridge] seq=45 dir=0xD3 result=1
+[move-bridge] seq=46 dir=0xD0 result=2
+[move-bridge] seq=47 dir=0x52 result=1
+[move-bridge] seq=48 dir=0x53 result=2
+[move-bridge] seq=49 dir=0xD0 result=2
+[move-bridge] seq=50 dir=0xD3 result=1
+[move-bridge] seq=51 dir=0xD0 result=2
+[move-bridge] seq=52 dir=0x52 result=1
+[move-bridge] seq=53 dir=0x53 result=2
+[move-bridge] seq=54 dir=0xD0 result=2
+[move-bridge] seq=55 dir=0xD3 result=1
+[move-bridge] seq=56 dir=0xD0 result=2
+[move-bridge] seq=57 dir=0x52 result=2
+[move-bridge] seq=58 dir=0x52 result=2
+[move-bridge] seq=59 dir=0x52 result=1
+[move-bridge] seq=60 dir=0x53 result=2
+[move-bridge] seq=61 dir=0x52 result=1
+[move-bridge] seq=62 dir=0x53 result=2
+[move-bridge] seq=63 dir=0x52 result=1
+[move-bridge] seq=64 dir=0x53 result=1
+[move-bridge] seq=65 dir=0xD3 result=1
+[move-bridge] seq=66 dir=0xD0 result=2
+[move-bridge] seq=67 dir=0x53 result=2
+[move-bridge] seq=68 dir=0xD0 result=2
+[move-bridge] seq=69 dir=0xD3 result=1
+[move-bridge] seq=70 dir=0xD0 result=2
+[move-bridge] seq=71 dir=0x53 result=2
+[move-bridge] seq=72 dir=0xD0 result=2
+[move-bridge] seq=73 dir=0xD3 result=2
+[move-bridge] seq=74 dir=0x52 result=2
+[move-bridge] seq=75 dir=0xD0 result=2
+[move-bridge] seq=76 dir=0x52 result=1
+[move-bridge] seq=77 dir=0x53 result=2
+[move-bridge] seq=78 dir=0xD0 result=2
+[move-bridge] seq=79 dir=0xD3 result=1
+[move-bridge] seq=80 dir=0xD0 result=2
+[move-bridge] seq=81 dir=0x52 result=1
+[move-bridge] seq=82 dir=0x53 result=2
+[move-bridge] seq=83 dir=0xD0 result=2
+[move-bridge] seq=84 dir=0xD3 result=2
+[move-bridge] seq=85 dir=0x52 result=2
+[move-bridge] seq=86 dir=0xD3 result=2
+[move-bridge] seq=87 dir=0x53 result=1
+[move-bridge] seq=88 dir=0xD3 result=2
+[move-bridge] seq=89 dir=0x52 result=2
+[move-bridge] seq=90 dir=0xD3 result=2
+[move-bridge] seq=91 dir=0x53 result=1
+[move-bridge] seq=92 dir=0xD3 result=2
+[move-bridge] seq=93 dir=0x52 result=2
+[move-bridge] seq=94 dir=0xD3 result=2
+[move-bridge] seq=95 dir=0x53 result=1
+[move-bridge] seq=96 dir=0xD3 result=2
+[move-bridge] seq=97 dir=0x52 result=2
+[move-bridge] seq=98 dir=0xD3 result=2
+[move-bridge] seq=99 dir=0x53 result=1
+[move-bridge] seq=100 dir=0xD3 result=2
+[move-bridge] seq=101 dir=0x52 result=2
+[move-bridge] seq=102 dir=0xD3 result=2
+[move-bridge] seq=103 dir=0x53 result=1
+[move-bridge] seq=104 dir=0xD3 result=2
+[move-bridge] seq=105 dir=0x52 result=2
+[move-bridge] seq=106 dir=0xD3 result=2
+[move-bridge] seq=107 dir=0x53 result=1
+[move-bridge] seq=108 dir=0xD3 result=2
+[move-bridge] seq=109 dir=0x52 result=2
+[move-bridge] seq=110 dir=0xD3 result=2
+[move-bridge] seq=111 dir=0x53 result=1
+[move-bridge] seq=112 dir=0xD3 result=2
+[move-bridge] seq=113 dir=0x52 result=2
+[move-bridge] seq=114 dir=0xD3 result=2
+[move-bridge] seq=115 dir=0x53 result=2
+[move-bridge] seq=116 dir=0x52 result=1
+[move-bridge] seq=117 dir=0x53 result=2
+[move-bridge] seq=118 dir=0x52 result=1
+[move-bridge] seq=119 dir=0x53 result=1
+[move-bridge] seq=120 dir=0xD3 result=2
+[move-bridge] seq=121 dir=0x52 result=2
+[move-bridge] seq=122 dir=0xD3 result=2
+[move-bridge] seq=123 dir=0x53 result=1
+[move-bridge] seq=124 dir=0xD3 result=2
+[move-bridge] seq=125 dir=0x52 result=2
+[move-bridge] seq=126 dir=0xD3 result=2
+[move-bridge] seq=127 dir=0x53 result=1
+[move-bridge] seq=128 dir=0xD3 result=2
+[move-bridge] seq=129 dir=0x52 result=2
+[move-bridge] seq=130 dir=0xD3 result=2
+[move-bridge] seq=131 dir=0x53 result=1
+[move-bridge] seq=132 dir=0xD3 result=2
+[move-bridge] seq=133 dir=0x52 result=2
+[move-bridge] seq=134 dir=0xD3 result=2
+[move-bridge] seq=135 dir=0x53 result=2
+[move-bridge] seq=136 dir=0x52 result=1
+[move-bridge] seq=137 dir=0x53 result=2
+[move-bridge] seq=138 dir=0x52 result=2
+[move-bridge] seq=139 dir=0x52 result=2
+[move-bridge] seq=140 dir=0x52 result=2
+[move-bridge] seq=141 dir=0x52 result=2
+[move-bridge] seq=142 dir=0x52 result=2
+[move-bridge] seq=143 dir=0x52 result=2
+[move-bridge] seq=144 dir=0x52 result=1
+[move-bridge] seq=145 dir=0x53 result=2
+[move-bridge] seq=146 dir=0x52 result=1
+[move-bridge] seq=147 dir=0x53 result=2
+[move-bridge] seq=148 dir=0x52 result=1
+[move-bridge] seq=149 dir=0x53 result=1
+[move-bridge] seq=150 dir=0xD3 result=2
+[move-bridge] seq=151 dir=0x52 result=2
+[move-bridge] seq=152 dir=0xD3 result=2
+[move-bridge] seq=153 dir=0x53 result=1
+[move-bridge] seq=154 dir=0xD3 result=2
+[move-bridge] seq=155 dir=0x52 result=2
+[move-bridge] seq=156 dir=0xD3 result=2
+[move-bridge] seq=157 dir=0x53 result=2
+[move-bridge] seq=158 dir=0x52 result=1
+[move-bridge] seq=159 dir=0x53 result=2
+[move-bridge] seq=160 dir=0x52 result=1
+[move-bridge] seq=161 dir=0x53 result=2
+[move-bridge] seq=162 dir=0x52 result=1
+[move-bridge] seq=163 dir=0x53 result=2
+[move-bridge] seq=164 dir=0x52 result=2
+[move-bridge] seq=165 dir=0x52 result=2
+[move-bridge] seq=166 dir=0x52 result=2
+[move-bridge] seq=167 dir=0x52 result=2
+[move-bridge] seq=168 dir=0x52 result=1
+[move-bridge] seq=169 dir=0x53 result=1
+[move-bridge] seq=170 dir=0xD3 result=2
+[move-bridge] seq=171 dir=0x52 result=2
+[move-bridge] seq=172 dir=0xD0 result=2
+[move-bridge] seq=173 dir=0x52 result=1
+[move-bridge] seq=174 dir=0x53 result=2
+[move-bridge] seq=175 dir=0xD0 result=2
+[move-bridge] seq=176 dir=0xD3 result=1
+[move-bridge] seq=177 dir=0xD0 result=2
+[move-bridge] seq=178 dir=0x52 result=2
+[move-bridge] seq=179 dir=0x52 result=2
+[move-bridge] seq=180 dir=0x52 result=1
+[move-bridge] seq=181 dir=0x53 result=2
+[move-bridge] seq=182 dir=0x52 result=1
+[move-bridge] seq=183 dir=0x53 result=2
+[move-bridge] seq=184 dir=0x52 result=1
+[move-bridge] seq=185 dir=0x53 result=2
+[move-bridge] seq=186 dir=0x52 result=1
+[move-bridge] seq=187 dir=0x53 result=2
+[move-bridge] seq=188 dir=0x52 result=1
+[move-bridge] seq=189 dir=0x53 result=1
+[move-bridge] seq=190 dir=0xD3 result=2
+[move-bridge] seq=191 dir=0x52 result=2
+[move-bridge] seq=192 dir=0xD3 result=2
+[move-bridge] seq=193 dir=0x53 result=1
+[move-bridge] seq=194 dir=0xD3 result=2
+[move-bridge] seq=195 dir=0x52 result=2
+[move-bridge] seq=196 dir=0xD3 result=2
+[move-bridge] seq=197 dir=0x53 result=1
+[move-bridge] seq=198 dir=0xD3 result=2
+[move-bridge] seq=199 dir=0x52 result=2
+[move-bridge] seq=200 dir=0xD3 result=2
+[move-bridge] seq=201 dir=0x53 result=1
+[move-bridge] seq=202 dir=0xD3 result=2
+[move-bridge] seq=203 dir=0x52 result=2
+[move-bridge] seq=204 dir=0xD3 result=2
+[move-bridge] seq=205 dir=0x53 result=1
+[move-bridge] seq=206 dir=0xD3 result=2
+[move-bridge] seq=207 dir=0x52 result=2
+[move-bridge] seq=208 dir=0xD3 result=2
+[move-bridge] seq=209 dir=0x53 result=1
+[move-bridge] seq=210 dir=0xD3 result=2
+[move-bridge] seq=211 dir=0x52 result=2
+[move-bridge] seq=212 dir=0xD3 result=2
+[move-bridge] seq=213 dir=0x53 result=1
+[move-bridge] seq=214 dir=0xD3 result=2
+[move-bridge] seq=215 dir=0x52 result=2
+[move-bridge] seq=216 dir=0xD3 result=2
+[move-bridge] seq=217 dir=0x53 result=1
+[move-bridge] seq=218 dir=0xD3 result=2
+[move-bridge] seq=219 dir=0x52 result=2
+[move-bridge] seq=220 dir=0xD3 result=2
+[move-bridge] seq=221 dir=0x53 result=1
+[move-bridge] seq=222 dir=0xD3 result=1
+[move-bridge] seq=223 dir=0xD0 result=2
+[move-bridge] seq=224 dir=0x52 result=1
+[move-bridge] seq=225 dir=0x53 result=2
+[move-bridge] seq=226 dir=0xD0 result=2
+[move-bridge] seq=227 dir=0xD3 result=1
+[move-bridge] seq=228 dir=0xD0 result=2
+[move-bridge] seq=229 dir=0x52 result=1
+[move-bridge] seq=230 dir=0x53 result=2
+[move-bridge] seq=231 dir=0xD0 result=2
+[move-bridge] seq=232 dir=0xD3 result=2
+[move-bridge] seq=233 dir=0x52 result=2
+[move-bridge] seq=234 dir=0xD3 result=2
+[move-bridge] seq=235 dir=0x53 result=1
+[move-bridge] seq=236 dir=0xD3 result=2
+[move-bridge] seq=237 dir=0x52 result=2
+[move-bridge] seq=238 dir=0xD3 result=2
+[move-bridge] seq=239 dir=0x53 result=2
+[move-bridge] seq=240 dir=0x52 result=1
+[move-bridge] seq=241 dir=0x53 result=2
+[move-bridge] seq=242 dir=0x52 result=1
+[move-bridge] seq=243 dir=0x53 result=1
+[move-bridge] seq=244 dir=0xD3 result=1
+[move-bridge] seq=245 dir=0xD0 result=2
+[move-bridge] seq=246 dir=0x53 result=2
+[move-bridge] seq=247 dir=0xD0 result=2
+[move-bridge] seq=248 dir=0xD3 result=1
+[move-bridge] seq=249 dir=0xD0 result=2
+[move-bridge] seq=250 dir=0x53 result=2
+[move-bridge] seq=251 dir=0xD0 result=2
+[move-bridge] seq=252 dir=0xD3 result=1
+[move-bridge] seq=253 dir=0xD0 result=2
+[move-bridge] seq=254 dir=0x52 result=1
+[move-bridge] seq=255 dir=0x53 result=2
+[move-bridge] seq=256 dir=0xD0 result=2
+[move-bridge] seq=257 dir=0xD3 result=1
+[move-bridge] seq=258 dir=0xD0 result=2
+[move-bridge] seq=259 dir=0x52 result=2
+[move-bridge] seq=260 dir=0x52 result=2
+[move-bridge] seq=261 dir=0x52 result=1
+[move-bridge] seq=262 dir=0x53 result=1
+[move-bridge] seq=263 dir=0xD3 result=2
+[move-bridge] seq=264 dir=0x52 result=2
+[move-bridge] seq=265 dir=0xD0 result=2
+[move-bridge] seq=266 dir=0x52 result=1
+[move-bridge] seq=267 dir=0x53 result=2
+[move-bridge] seq=268 dir=0xD0 result=2
+[move-bridge] seq=269 dir=0xD3 result=1
+[move-bridge] seq=270 dir=0xD0 result=2
+[move-bridge] seq=271 dir=0x52 result=1
+[move-bridge] seq=272 dir=0x53 result=2
+[move-bridge] seq=273 dir=0xD0 result=2
+[move-bridge] seq=274 dir=0xD3 result=2
+[move-bridge] seq=275 dir=0x52 result=2
+[move-bridge] seq=276 dir=0xD3 result=2
+[move-bridge] seq=277 dir=0x53 result=1
+[move-bridge] seq=278 dir=0xD3 result=2
+[move-bridge] seq=279 dir=0x52 result=2
+[move-bridge] seq=280 dir=0xD3 result=2
+[move-bridge] seq=281 dir=0x53 result=1
+[move-bridge] seq=282 dir=0xD3 result=1
+[move-bridge] seq=283 dir=0xD0 result=1
+[move-bridge] seq=284 dir=0x52 result=2
+[move-bridge] seq=285 dir=0xD0 result=1
+[move-bridge] seq=286 dir=0x52 result=2
+[move-bridge] seq=287 dir=0xD0 result=1
+[move-bridge] seq=288 dir=0x53 result=2
+[move-bridge] seq=289 dir=0x53 result=2
+[move-bridge] seq=290 dir=0xD3 result=2
+[move-bridge] seq=291 dir=0x53 result=1
+[move-bridge] seq=292 dir=0xD3 result=2
+[move-bridge] seq=293 dir=0x52 result=2
+[move-bridge] seq=294 dir=0xD0 result=1
+[move-bridge] seq=295 dir=0xD3 result=2
+[move-bridge] seq=296 dir=0x53 result=2
+[move-bridge] seq=297 dir=0xD0 result=2
+[move-bridge] seq=298 dir=0xD3 result=1
+[move-bridge] seq=299 dir=0xD0 result=1
+[move-bridge] seq=300 dir=0x53 result=2
+[move-bridge] seq=301 dir=0x53 result=2
+[move-bridge] seq=302 dir=0x52 result=2
+[move-bridge] seq=303 dir=0xD0 result=1
+[move-bridge] seq=304 dir=0x52 result=2
+[move-bridge] seq=305 dir=0xD0 result=1
+[move-bridge] seq=306 dir=0x53 result=2
+[move-bridge] seq=307 dir=0x53 result=2
+[move-bridge] seq=308 dir=0x52 result=2
+[move-bridge] seq=309 dir=0xD0 result=1
+[move-bridge] seq=310 dir=0x52 result=2
+[move-bridge] seq=311 dir=0xD0 result=1
+[move-bridge] seq=312 dir=0x52 result=2
+[move-bridge] seq=313 dir=0xD0 result=1
+[move-bridge] seq=314 dir=0x52 result=2
+[move-bridge] seq=315 dir=0xD0 result=1
+[move-bridge] seq=316 dir=0x52 result=2
+[move-bridge] seq=317 dir=0xD0 result=1
+[move-bridge] seq=318 dir=0x52 result=2
+[move-bridge] seq=319 dir=0xD0 result=1
+[move-bridge] seq=320 dir=0x52 result=2
+[move-bridge] seq=321 dir=0xD0 result=1
+[move-bridge] seq=322 dir=0x52 result=2
+[move-bridge] seq=323 dir=0xD0 result=2
+[move-bridge] seq=324 dir=0x53 result=2
+[move-bridge] seq=325 dir=0xD0 result=2
+[move-bridge] seq=326 dir=0xD3 result=1
+[move-bridge] seq=327 dir=0xD0 result=2
+[move-bridge] seq=328 dir=0x53 result=2
+[move-bridge] seq=329 dir=0xD0 result=2
+[move-bridge] seq=330 dir=0xD3 result=1
+[move-bridge] seq=331 dir=0xD0 result=2
+[move-bridge] seq=332 dir=0x53 result=2
+[move-bridge] seq=333 dir=0xD0 result=2
+[move-bridge] seq=334 dir=0xD3 result=1
+[move-bridge] seq=335 dir=0xD0 result=2
+[move-bridge] seq=336 dir=0x53 result=2
+[move-bridge] seq=337 dir=0xD0 result=2
+[move-bridge] seq=338 dir=0xD3 result=2
+[move-bridge] seq=339 dir=0x52 result=2
+[move-bridge] seq=340 dir=0xD0 result=1
+[move-bridge] seq=341 dir=0xD3 result=2
+[move-bridge] seq=342 dir=0x53 result=1
+[move-bridge] seq=343 dir=0xD3 result=2
+[move-bridge] seq=344 dir=0x52 result=2
+[move-bridge] seq=345 dir=0xD0 result=1
+[move-bridge] seq=346 dir=0xD3 result=2
+[move-bridge] seq=347 dir=0x53 result=2
+[move-bridge] seq=348 dir=0xD0 result=2
+[move-bridge] seq=349 dir=0xD3 result=2
+[move-bridge] seq=350 dir=0x52 result=2
+[move-bridge] seq=351 dir=0xD3 result=2
+[move-bridge] seq=352 dir=0x53 result=1
+[move-bridge] seq=353 dir=0xD3 result=2
+[move-bridge] seq=354 dir=0x52 result=2
+[move-bridge] seq=355 dir=0xD3 result=2
+[move-bridge] seq=356 dir=0x53 result=1
+[move-bridge] seq=357 dir=0xD3 result=1
+[move-bridge] seq=358 dir=0xD0 result=1
+[move-bridge] seq=359 dir=0x52 result=2
+[move-bridge] seq=360 dir=0xD0 result=1
+[move-bridge] seq=361 dir=0x52 result=2
+[move-bridge] seq=362 dir=0xD0 result=2
+[move-bridge] seq=363 dir=0x52 result=1
+[move-bridge] seq=364 dir=0x53 result=2
+[move-bridge] seq=365 dir=0xD0 result=2
+[move-bridge] seq=366 dir=0xD3 result=1
+[move-bridge] seq=367 dir=0xD0 result=2
+[move-bridge] seq=368 dir=0x52 result=1
+[move-bridge] seq=369 dir=0x53 result=2
+[move-bridge] seq=370 dir=0xD0 result=2
+[move-bridge] seq=371 dir=0xD3 result=1
+[move-bridge] seq=372 dir=0xD0 result=2
+[move-bridge] seq=373 dir=0x52 result=1
+[move-bridge] seq=374 dir=0x53 result=2
+[move-bridge] seq=375 dir=0xD0 result=2
+[move-bridge] seq=376 dir=0xD3 result=1
+[move-bridge] seq=377 dir=0xD0 result=2
+[move-bridge] seq=378 dir=0x52 result=1
+[move-bridge] seq=379 dir=0x53 result=2
+[move-bridge] seq=380 dir=0xD0 result=2
+[move-bridge] seq=381 dir=0xD3 result=1
+[move-bridge] seq=382 dir=0xD0 result=2
+[move-bridge] seq=383 dir=0x52 result=1
+[move-bridge] seq=384 dir=0x53 result=2
+[move-bridge] seq=385 dir=0xD0 result=2
+[move-bridge] seq=386 dir=0xD3 result=1
+[move-bridge] seq=387 dir=0xD0 result=2
+[move-bridge] seq=388 dir=0x52 result=1
+[move-bridge] seq=389 dir=0x53 result=2
+[move-bridge] seq=390 dir=0xD0 result=2
+[move-bridge] seq=391 dir=0xD3 result=2
+[move-bridge] seq=392 dir=0x52 result=2
+[move-bridge] seq=393 dir=0xD3 result=2
+[move-bridge] seq=394 dir=0x53 result=1
+[move-bridge] seq=395 dir=0xD3 result=2
+[move-bridge] seq=396 dir=0x52 result=2
+[move-bridge] seq=397 dir=0xD3 result=2
+[move-bridge] seq=398 dir=0x53 result=1
+[move-bridge] seq=399 dir=0xD3 result=1
+[move-bridge] seq=400 dir=0xD0 result=1
+[move-bridge] seq=401 dir=0x52 result=2
+[move-bridge] seq=402 dir=0xD0 result=1
+[move-bridge] seq=403 dir=0x52 result=2
+[move-bridge] seq=404 dir=0xD0 result=1
+[move-bridge] seq=405 dir=0x53 result=2
+[move-bridge] seq=406 dir=0x53 result=2
+[move-bridge] seq=407 dir=0x53 result=2
+[move-bridge] seq=408 dir=0x53 result=2
+[move-bridge] seq=409 dir=0x53 result=2
+[move-bridge] seq=410 dir=0x53 result=2
+[move-bridge] seq=411 dir=0x53 result=2
+[move-bridge] seq=412 dir=0x53 result=2
+[move-bridge] seq=413 dir=0xD3 result=2
+[move-bridge] seq=414 dir=0x53 result=1
+[move-bridge] seq=415 dir=0xD3 result=2
+[move-bridge] seq=416 dir=0x52 result=2
+[move-bridge] seq=417 dir=0xD0 result=1
+[move-bridge] seq=418 dir=0xD3 result=2
+[move-bridge] seq=419 dir=0x53 result=1
+[move-bridge] seq=420 dir=0xD3 result=2
+[move-bridge] seq=421 dir=0x52 result=2
+[move-bridge] seq=422 dir=0xD0 result=1
+[move-bridge] seq=423 dir=0xD3 result=2
+[move-bridge] seq=424 dir=0x53 result=1
+[move-bridge] seq=425 dir=0xD3 result=2
+[move-bridge] seq=426 dir=0x52 result=2
+[move-bridge] seq=427 dir=0xD0 result=1
+[move-bridge] seq=428 dir=0xD3 result=2
+[move-bridge] seq=429 dir=0x53 result=1
+[move-bridge] seq=430 dir=0xD3 result=1
+[move-bridge] seq=431 dir=0xD0 result=2
+[move-bridge] seq=432 dir=0x53 result=2
+[move-bridge] seq=433 dir=0xD0 result=2
+[move-bridge] seq=434 dir=0xD3 result=1
+[move-bridge] seq=435 dir=0xD0 result=2
+[move-bridge] seq=436 dir=0x53 result=2
+[move-bridge] seq=437 dir=0xD0 result=2
+[move-bridge] seq=438 dir=0xD3 result=1
+[move-bridge] seq=439 dir=0xD0 result=2
+[move-bridge] seq=440 dir=0x53 result=2
+[move-bridge] seq=441 dir=0xD0 result=2
+[move-bridge] seq=442 dir=0xD3 result=1
+[move-bridge] seq=443 dir=0xD0 result=2
+[move-bridge] seq=444 dir=0x53 result=2
+[move-bridge] seq=445 dir=0xD0 result=2
+[move-bridge] seq=446 dir=0xD3 result=1
+[move-bridge] seq=447 dir=0xD0 result=1
+[move-bridge] seq=448 dir=0x52 result=2
+[move-bridge] seq=449 dir=0xD0 result=1
+[move-bridge] seq=450 dir=0x52 result=2
+[move-bridge] seq=451 dir=0xD0 result=2
+[move-bridge] seq=452 dir=0x53 result=2
+[move-bridge] seq=453 dir=0xD0 result=2
+[move-bridge] seq=454 dir=0xD3 result=1
+[move-bridge] seq=455 dir=0xD0 result=2
+[move-bridge] seq=456 dir=0x53 result=2
+[move-bridge] seq=457 dir=0xD0 result=2
+[move-bridge] seq=458 dir=0xD3 result=2
+[move-bridge] seq=459 dir=0x52 result=2
+[move-bridge] seq=460 dir=0xD0 result=1
+[move-bridge] seq=461 dir=0xD3 result=2
+[move-bridge] seq=462 dir=0x53 result=1
+[move-bridge] seq=463 dir=0xD3 result=2
+[move-bridge] seq=464 dir=0x52 result=2
+[move-bridge] seq=465 dir=0xD0 result=1
+[move-bridge] seq=466 dir=0xD3 result=2
+[move-bridge] seq=467 dir=0x53 result=1
+[move-bridge] seq=468 dir=0xD3 result=2
+[move-bridge] seq=469 dir=0x52 result=2
+[move-bridge] seq=470 dir=0xD0 result=1
+[move-bridge] seq=471 dir=0xD3 result=2
+[move-bridge] seq=472 dir=0x53 result=1
+[move-bridge] seq=473 dir=0xD3 result=2
+[move-bridge] seq=474 dir=0x52 result=2
+[move-bridge] seq=475 dir=0xD0 result=1
+[move-bridge] seq=476 dir=0xD3 result=2
+[move-bridge] seq=477 dir=0x53 result=1
+[move-bridge] seq=478 dir=0xD3 result=2
+[move-bridge] seq=479 dir=0x52 result=2
+[move-bridge] seq=480 dir=0xD0 result=1
+[move-bridge] seq=481 dir=0xD3 result=2
+[move-bridge] seq=482 dir=0x53 result=1
+[move-bridge] seq=483 dir=0xD3 result=2
+[move-bridge] seq=484 dir=0x52 result=2
+[move-bridge] seq=485 dir=0xD0 result=1
+[move-bridge] seq=486 dir=0xD3 result=2
+[move-bridge] seq=487 dir=0x53 result=1
+[move-bridge] seq=488 dir=0xD3 result=1
+[move-bridge] seq=489 dir=0xD0 result=2
+[move-bridge] seq=490 dir=0x53 result=2
+[move-bridge] seq=491 dir=0xD0 result=2
+[move-bridge] seq=492 dir=0xD3 result=1
+[move-bridge] seq=493 dir=0xD0 result=2
+[move-bridge] seq=494 dir=0x53 result=2
+[move-bridge] seq=495 dir=0xD0 result=2
+[move-bridge] seq=496 dir=0xD3 result=1
+[move-bridge] seq=497 dir=0xD0 result=2
+[move-bridge] seq=498 dir=0x52 result=1
+[move-bridge] seq=499 dir=0x53 result=2
+[move-bridge] seq=500 dir=0xD0 result=2
+[move-bridge] seq=501 dir=0xD3 result=1
+[move-bridge] seq=502 dir=0xD0 result=2
+[move-bridge] seq=503 dir=0x52 result=2
+[move-bridge] seq=504 dir=0x52 result=2
+[move-bridge] seq=505 dir=0x52 result=1
+[move-bridge] seq=506 dir=0x53 result=1
+[move-bridge] seq=507 dir=0xD3 result=2
+[move-bridge] seq=508 dir=0x52 result=2
+[move-bridge] seq=509 dir=0xD0 result=1
+[move-bridge] seq=510 dir=0xD3 result=2
+[move-bridge] seq=511 dir=0x53 result=1
+[move-bridge] seq=512 dir=0xD3 result=2
+[move-bridge] seq=513 dir=0x52 result=2
+[move-bridge] seq=514 dir=0xD0 result=1
+[move-bridge] seq=515 dir=0xD3 result=2
+[move-bridge] seq=516 dir=0x53 result=2
+[move-bridge] seq=517 dir=0xD0 result=2
+[move-bridge] seq=518 dir=0xD3 result=1
+[move-bridge] seq=519 dir=0xD0 result=1
+[move-bridge] seq=520 dir=0x53 result=2
+[move-bridge] seq=521 dir=0x53 result=2
+[move-bridge] seq=522 dir=0x52 result=2
+[move-bridge] seq=523 dir=0xD0 result=1
+[move-bridge] seq=524 dir=0x52 result=2
+[move-bridge] seq=525 dir=0xD0 result=1
+[move-bridge] seq=526 dir=0x52 result=2
+[move-bridge] seq=527 dir=0xD0 result=1
+[move-bridge] seq=528 dir=0x52 result=2
+[move-bridge] seq=529 dir=0xD0 result=2
+[move-bridge] seq=530 dir=0x53 result=2
+[move-bridge] seq=531 dir=0xD0 result=2
+[move-bridge] seq=532 dir=0xD3 result=1
+[move-bridge] seq=533 dir=0xD0 result=2
+[move-bridge] seq=534 dir=0x53 result=2
+[move-bridge] seq=535 dir=0xD0 result=2
+[move-bridge] seq=536 dir=0xD3 result=1
+[move-bridge] seq=537 dir=0xD0 result=1
+[move-bridge] seq=538 dir=0x52 result=2
+[move-bridge] seq=539 dir=0xD0 result=1
+[move-bridge] seq=540 dir=0x52 result=2
+[move-bridge] seq=541 dir=0xD0 result=1
+[move-bridge] seq=542 dir=0x52 result=2
+[move-bridge] seq=543 dir=0xD0 result=1
+[move-bridge] seq=544 dir=0x52 result=2
+[move-bridge] seq=545 dir=0xD0 result=1
+[move-bridge] seq=546 dir=0x52 result=2
+[move-bridge] seq=547 dir=0xD0 result=1
+[move-bridge] seq=548 dir=0x52 result=2
+[move-bridge] seq=549 dir=0xD0 result=1
+[move-bridge] seq=550 dir=0x52 result=2
+[move-bridge] seq=551 dir=0xD0 result=1
+[move-bridge] seq=552 dir=0x52 result=2
+[move-bridge] seq=553 dir=0xD0 result=1
+[move-bridge] seq=554 dir=0x53 result=2
+[move-bridge] seq=555 dir=0x53 result=2
+[move-bridge] seq=556 dir=0xD3 result=2
+[move-bridge] seq=557 dir=0x53 result=1
+[move-bridge] seq=558 dir=0xD3 result=2
+[move-bridge] seq=559 dir=0x52 result=2
+[move-bridge] seq=560 dir=0xD0 result=1
+[move-bridge] seq=561 dir=0xD3 result=2
+[move-bridge] seq=562 dir=0x53 result=2
+[move-bridge] seq=563 dir=0xD0 result=2
+[move-bridge] seq=564 dir=0xD3 result=1
+[move-bridge] seq=565 dir=0xD0 result=1
+[move-bridge] seq=566 dir=0x53 result=2
+[move-bridge] seq=567 dir=0x53 result=2
+[move-bridge] seq=568 dir=0x53 result=2
+[move-bridge] seq=569 dir=0x53 result=2
+[move-bridge] seq=570 dir=0x52 result=2
+[move-bridge] seq=571 dir=0xD0 result=1
+[move-bridge] seq=572 dir=0x52 result=2
+[move-bridge] seq=573 dir=0xD0 result=1
+[move-bridge] seq=574 dir=0x53 result=2
+[move-bridge] seq=575 dir=0x53 result=2
+[move-bridge] seq=576 dir=0x53 result=2
+[move-bridge] seq=577 dir=0x53 result=2
+[move-bridge] seq=578 dir=0x53 result=2
+[move-bridge] seq=579 dir=0x53 result=2
+[map] 13x13
+S......#.....
+######.###.#.
+.....#.....#.
+.###.#######.
+.#.........#.
+.#.#.#####.#.
+.#.#.#...#.#.
+.#.###.#.###.
+.#.....#.#...
+.#######.#.##
+...#...#.#.#.
+##.#.#.#.#.#.
+.....#.#....E
+[probe] done, status=OK

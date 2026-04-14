@@ -1,0 +1,15 @@
+r @$t0 = -0x8051+fffff802`1bff8051
+bp @$t0+31755F ".printf \"[IOCTL MOVE] seq=%x dir=%x\\n\", poi(@r14+4), poi(@r14); gc"
+bp @$t0+316D05 ".printf \"[Set LastError] LastError=%x\\n\", @ebx; gc"
+bp @$t0+319C07 ".printf \"[CALL KeReleaseSemaphore] Semphore: %mu\\n\", @rdx; gc"
+bp @$t0+318750 ".printf \"[Set ObjectHandleFlagInformation] val=%04x\\n\", wo(@r8); gc"
+bp @$t0+2306h ".printf \"[Set Event] MazeMoveWall\\n\"; gc"
+bp @$t0+2313h ".printf \"[Set Event] MazeMoveOK\\n\"; gc"
+bp @$t0+317607h ".printf \"[Final Result] %04x\\n\", @rsi; gc"
+
+r @$t0 = -0x8051+fffff802`1c578051
+bc *
+.logclose
+.shell cmd /c type nul > F:\Learn\REprac\TencentGameSecurity\2026\VMShare\maze_bridge\maze_leak.txt
+.logopen F:\Learn\REprac\TencentGameSecurity\2026\VMShare\maze_bridge\maze_leak.txt
+bp @$t0+317607h ".printf \"[Final Result] %04x\\n\", @rsi; gc"
